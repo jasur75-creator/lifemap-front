@@ -26,6 +26,7 @@ const pwaManifest = {
 
 // https://vitejs.dev/config/
 export default defineConfig({
+  base: '/lifemap-front/',
   plugins: [vue(), VitePWA({ manifest: pwaManifest })],
   resolve: {
     alias: {
